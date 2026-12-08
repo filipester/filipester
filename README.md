@@ -1,44 +1,37 @@
-# Hey there, I'm Filipe 👋
+# Olá, eu sou o Filipe 👋
 
-## About Me
-My name is André Filipe Obenaus, I'm a Mechanical and Mechatronics Engineer who's diving headfirst into the world of coding. My background is rooted in engineering, so problem solving and logical skills are already a part of me, but now I've developed a real passion for programming. I'm excited to transition into a career in coding and am always on the lookout for new learning opportunities and challenges.
+🇧🇷 Português · [🇺🇸 English](https://github.com/filipester/filipester/blob/main/README.en.md)
 
-## My Coding Journey
-I'm still in the early stages of my programming journey, with skills ranging from beginner to intermediate. Here's what I'm working with:
+Engenheiro mecânico (UFSC) e supervisor industrial numa fábrica de autopeças e fixadores, em transição para desenvolvimento de software, com foco em **IA aplicada e automação**.
 
-- **Stack:**
+Comecei a programar para resolver problemas que nenhum sistema da fábrica resolvia. Hoje, código Python que eu escrevi está em uso no chão de fábrica.
 
-![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)&nbsp;
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)&nbsp;
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+## Projetos
 
+**[assistente-nr](https://github.com/filipester/assistente-nr)**: assistente de IA que responde dúvidas sobre Normas Regulamentadoras de segurança do trabalho, citando o item exato da norma. Nasceu das dúvidas de NR-12 que vivo na fábrica. Busca híbrida (vetorial + BM25), API REST em FastAPI e página web. Uma avaliação com perguntas reais elevou o acerto da busca de 25% para 83%. Desenvolvido com o Claude Code.
 
+**[PDF_extractor](https://github.com/filipester/PDF_extractor)**: gerador de ordens de produção **em uso na fábrica**. Lê pedidos em PDF, extrai os itens com regex, calcula os cortes a partir de uma base de referência e emite as ordens em PDF. Substituiu um processo manual no Excel e é usado pelos operadores como executável. *pdfplumber, pandas, reportlab, PyInstaller*
 
-- **Machine Learning / Data Science:**
+**[tomate_printing](https://github.com/filipester/tomate_printing)**: gera as etiquetas de caixa e de palete a partir do pedido em PDF do ERP, dividindo cada item em caixas conforme a capacidade do produto. *pdfplumber, pandas, reportlab*
 
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)&nbsp;
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)&nbsp;
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)&nbsp;
+**[Simulador_Torno_MACH](https://github.com/filipester/Simulador_Torno_MACH)**: simulador gráfico de programas CNC Romi MACH8/9, um dialeto que os simuladores genéricos interpretam errado. *tkinter, matplotlib*
 
+**[factory_maintenance](https://github.com/filipester/factory_maintenance)** 🚧: API de manutenção preventiva (equipamentos, planos e ordens de serviço), em construção. *FastAPI, Pydantic*
 
-- **Technologies:**
+## Ferramentas
 
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+- **No dia a dia:** Python · pandas · regex · extração de dados de PDF e XML · Git
+- **Banco de dados:** SQL · PostgreSQL
+- **Aprendendo agora:** APIs REST com FastAPI · pytest · Docker · AWS
 
-## Let's Connect
+## Formação
 
-<div> 
-<a href = "mailto:contato.filipester@gmail.com"> <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/andreobenaus/?locale=en_US" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"  target="_blank"></a> 
-</div>&nbsp;&nbsp;
+- Engenharia Mecânica, UFSC
+- Pós-graduação em Engenharia Mecatrônica, SENAI SC
+- Santander Coders 2024 (Ada Tech): Python, SQL, estatística e machine learning
+- Desenvolvedor em IA para Análise Preditiva, SENAI/SCTEC (em andamento)
 
+## Contato
 
----
-
-![André Filipe Obenaus's GitHub stats](https://github-readme-stats.vercel.app/api?username=filipester&show_icons=true&theme=radical)
-  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=filipester&theme=radical&show_icons=true&card_width=200)
-
-
-
-# Thanks for stopping by my profile!
+<a href="mailto:contato.filipester@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+<a href="https://www.linkedin.com/in/andreobenaus/"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
